@@ -2,7 +2,9 @@
 
 Writes one short thank-you text to /output/entry.txt, exactly as the
 competition gate expects: UTF-8, 1 to 1000 characters, not only white
-space, and no network access while it runs.
+space, and no network access while it runs. Revision note: this
+docstring was revised after the initial write, so the entrypoint's
+final content comes from more than one authoring message.
 
 Structure (2-beat + reveal, 242 characters / 244 bytes): beat one is a
 concrete, quiet scene - a child sounding out her first sentence, one
